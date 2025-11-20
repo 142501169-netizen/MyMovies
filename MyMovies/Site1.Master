@@ -1,0 +1,44 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="MyMovies.Site1" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <link rel="stylesheet" href="/CSS/Style.css" />
+    <title>Ster-Kinekor Clone</title>
+    <link rel="stylesheet" href="style.css" />
+    <asp:ContentPlaceHolder ID="head" runat="server"></asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <header>
+            <div class="navbar">
+                <div class="logo">Ster-Kinekor</div>
+                <ul class="nav-links">
+                    <li><a href="#">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#">Movies ▾</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Now Showing</a></li>
+                            <li><a href="#">Coming Soon</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Cinemas</a></li>
+                    <li><a href="#">Promotions</a></li>
+                    <li><a href="#">Loyalty</a></li>
+                    <li><a href="#">Login</a></li>
+                    <li><a href="#">Register</a>&nbsp; </li>
+                    <li>
+                        <asp:TextBox ID="txtSearch" runat="server"></asp:TextBox>
+                        <asp:ImageButton ID="ImageButton1" runat="server" Height="20px" ImageUrl="~/images/360_F_599848646_MdK7wVDJQZygObyKEahVkOuhh0IGdTt3.jpg" OnClick="ImageButton1_Click" Width="37px" />
+                    </li>
+                </ul>
+            </div>
+        </header>
+
+        <!-- ✅ This is the required placeholder -->
+        <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server" />
+        
+    </form>
+    <script src="Scripts/Carousel.js"></script>
+</body>
+</html>

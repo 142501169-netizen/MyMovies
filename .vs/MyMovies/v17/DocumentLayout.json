@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{98C50569-BB4C-4067-896C-5BA406AE9A25}|MyMovies\\MyMovies.csproj|C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\mymovies\\index.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{98C50569-BB4C-4067-896C-5BA406AE9A25}|MyMovies\\MyMovies.csproj|solutionrelative:mymovies\\index.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98C50569-BB4C-4067-896C-5BA406AE9A25}|MyMovies\\MyMovies.csproj|C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\mymovies\\search.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{98C50569-BB4C-4067-896C-5BA406AE9A25}|MyMovies\\MyMovies.csproj|solutionrelative:mymovies\\search.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98C50569-BB4C-4067-896C-5BA406AE9A25}|MyMovies\\MyMovies.csproj|c:\\users\\mumtaaz\\source\\repos\\mymovies\\mymovies\\site1.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98C50569-BB4C-4067-896C-5BA406AE9A25}|MyMovies\\MyMovies.csproj|solutionrelative:mymovies\\site1.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98C50569-BB4C-4067-896C-5BA406AE9A25}|MyMovies\\MyMovies.csproj|c:\\users\\mumtaaz\\source\\repos\\mymovies\\mymovies\\site1.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{98C50569-BB4C-4067-896C-5BA406AE9A25}|MyMovies\\MyMovies.csproj|solutionrelative:mymovies\\site1.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98C50569-BB4C-4067-896C-5BA406AE9A25}|MyMovies\\MyMovies.csproj|C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\mymovies\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{98C50569-BB4C-4067-896C-5BA406AE9A25}|MyMovies\\MyMovies.csproj|solutionrelative:mymovies\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98C50569-BB4C-4067-896C-5BA406AE9A25}|MyMovies\\MyMovies.csproj|C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\mymovies\\delet.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{98C50569-BB4C-4067-896C-5BA406AE9A25}|MyMovies\\MyMovies.csproj|solutionrelative:mymovies\\delet.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98C50569-BB4C-4067-896C-5BA406AE9A25}|MyMovies\\MyMovies.csproj|C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\mymovies\\productdetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98C50569-BB4C-4067-896C-5BA406AE9A25}|MyMovies\\MyMovies.csproj|solutionrelative:mymovies\\productdetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98C50569-BB4C-4067-896C-5BA406AE9A25}|MyMovies\\MyMovies.csproj|C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\mymovies\\productdetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{98C50569-BB4C-4067-896C-5BA406AE9A25}|MyMovies\\MyMovies.csproj|solutionrelative:mymovies\\productdetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98C50569-BB4C-4067-896C-5BA406AE9A25}|MyMovies\\MyMovies.csproj|C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\mymovies\\index.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98C50569-BB4C-4067-896C-5BA406AE9A25}|MyMovies\\MyMovies.csproj|solutionrelative:mymovies\\index.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98C50569-BB4C-4067-896C-5BA406AE9A25}|MyMovies\\MyMovies.csproj|C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\mymovies\\delet.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98C50569-BB4C-4067-896C-5BA406AE9A25}|MyMovies\\MyMovies.csproj|solutionrelative:mymovies\\delet.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98C50569-BB4C-4067-896C-5BA406AE9A25}|MyMovies\\MyMovies.csproj|C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\mymovies\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{98C50569-BB4C-4067-896C-5BA406AE9A25}|MyMovies\\MyMovies.csproj|solutionrelative:mymovies\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98C50569-BB4C-4067-896C-5BA406AE9A25}|MyMovies\\MyMovies.csproj|C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\mymovies\\cinema.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{98C50569-BB4C-4067-896C-5BA406AE9A25}|MyMovies\\MyMovies.csproj|solutionrelative:mymovies\\cinema.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98C50569-BB4C-4067-896C-5BA406AE9A25}|MyMovies\\MyMovies.csproj|C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\mymovies\\scripts\\carousel.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{98C50569-BB4C-4067-896C-5BA406AE9A25}|MyMovies\\MyMovies.csproj|solutionrelative:mymovies\\scripts\\carousel.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98C50569-BB4C-4067-896C-5BA406AE9A25}|MyMovies\\MyMovies.csproj|C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\mymovies\\addnewuser.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{98C50569-BB4C-4067-896C-5BA406AE9A25}|MyMovies\\MyMovies.csproj|solutionrelative:mymovies\\addnewuser.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Site1.Master.cs",
+              "DocumentMoniker": "C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\MyMovies\\Site1.Master.cs",
+              "RelativeDocumentMoniker": "MyMovies\\Site1.Master.cs",
+              "ToolTip": "C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\MyMovies\\Site1.Master.cs",
+              "RelativeToolTip": "MyMovies\\Site1.Master.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T07:19:31.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Search.aspx",
+              "DocumentMoniker": "C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\MyMovies\\Search.aspx",
+              "RelativeDocumentMoniker": "MyMovies\\Search.aspx",
+              "ToolTip": "C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\MyMovies\\Search.aspx*",
+              "RelativeToolTip": "MyMovies\\Search.aspx*",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-15T06:52:14.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Delet.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\MyMovies\\Delet.aspx.cs",
+              "RelativeDocumentMoniker": "MyMovies\\Delet.aspx.cs",
+              "ToolTip": "C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\MyMovies\\Delet.aspx.cs",
+              "RelativeToolTip": "MyMovies\\Delet.aspx.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAswBIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T06:53:04.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Productdetails.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\MyMovies\\Productdetails.aspx.cs",
+              "RelativeDocumentMoniker": "MyMovies\\Productdetails.aspx.cs",
+              "ToolTip": "C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\MyMovies\\Productdetails.aspx.cs",
+              "RelativeToolTip": "MyMovies\\Productdetails.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T11:01:00.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\MyMovies\\Index.aspx.cs",
+              "RelativeDocumentMoniker": "MyMovies\\Index.aspx.cs",
+              "ToolTip": "C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\MyMovies\\Index.aspx.cs",
+              "RelativeToolTip": "MyMovies\\Index.aspx.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBUAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T07:14:24.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Productdetails.aspx",
+              "DocumentMoniker": "C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\MyMovies\\Productdetails.aspx",
+              "RelativeDocumentMoniker": "MyMovies\\Productdetails.aspx",
+              "ToolTip": "C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\MyMovies\\Productdetails.aspx",
+              "RelativeToolTip": "MyMovies\\Productdetails.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-06T07:12:16.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.aspx",
+              "DocumentMoniker": "C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\MyMovies\\Index.aspx",
+              "RelativeDocumentMoniker": "MyMovies\\Index.aspx",
+              "ToolTip": "C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\MyMovies\\Index.aspx",
+              "RelativeToolTip": "MyMovies\\Index.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-29T07:10:30.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Site1.Master",
+              "DocumentMoniker": "C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\MyMovies\\Site1.Master",
+              "RelativeDocumentMoniker": "MyMovies\\Site1.Master",
+              "ToolTip": "C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\MyMovies\\Site1.Master",
+              "RelativeToolTip": "MyMovies\\Site1.Master",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-29T07:22:46.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AddNewUser.aspx",
+              "DocumentMoniker": "C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\MyMovies\\AddNewUser.aspx",
+              "RelativeDocumentMoniker": "MyMovies\\AddNewUser.aspx",
+              "ToolTip": "C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\MyMovies\\AddNewUser.aspx",
+              "RelativeToolTip": "MyMovies\\AddNewUser.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-31T10:05:14.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Delet.aspx",
+              "DocumentMoniker": "C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\MyMovies\\Delet.aspx",
+              "RelativeDocumentMoniker": "MyMovies\\Delet.aspx",
+              "ToolTip": "C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\MyMovies\\Delet.aspx",
+              "RelativeToolTip": "MyMovies\\Delet.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-31T10:06:33.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Carousel.js",
+              "DocumentMoniker": "C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\MyMovies\\Scripts\\Carousel.js",
+              "RelativeDocumentMoniker": "MyMovies\\Scripts\\Carousel.js",
+              "ToolTip": "C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\MyMovies\\Scripts\\Carousel.js",
+              "RelativeToolTip": "MyMovies\\Scripts\\Carousel.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-07-29T10:51:33.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Cinema.aspx",
+              "DocumentMoniker": "C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\MyMovies\\Cinema.aspx",
+              "RelativeDocumentMoniker": "MyMovies\\Cinema.aspx",
+              "ToolTip": "C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\MyMovies\\Cinema.aspx",
+              "RelativeToolTip": "MyMovies\\Cinema.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-29T07:59:45.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\MyMovies\\Login.aspx",
+              "RelativeDocumentMoniker": "MyMovies\\Login.aspx",
+              "ToolTip": "C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\MyMovies\\Login.aspx",
+              "RelativeToolTip": "MyMovies\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-29T07:40:36.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Style.css",
+              "DocumentMoniker": "C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\MyMovies\\CSS\\Style.css",
+              "RelativeDocumentMoniker": "MyMovies\\CSS\\Style.css",
+              "ToolTip": "C:\\Users\\Mumtaaz\\source\\repos\\MyMovies\\MyMovies\\CSS\\Style.css",
+              "RelativeToolTip": "MyMovies\\CSS\\Style.css",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAADkAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-07-29T07:25:02.209Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

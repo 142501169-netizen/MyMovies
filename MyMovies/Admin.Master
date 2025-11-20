@@ -1,0 +1,31 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Admin.master.cs" Inherits="MyMovies.Admin" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <title>Admin Panel</title>
+    <link href="~/CSS/Admin.css" rel="stylesheet" type="text/css" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+           <!-- Navigation Bar -->
+        <nav class="navbar">
+            <ul>
+                <li><a href="Index.aspx">Home</a></li>
+                <li><a href="Delete.aspx">Delete</a></li>
+                <li><a href="Login.aspx">Login</a></li>
+                <li><a href="Update.aspx">Update</a></li>
+                <li><a href="Insert.aspx">Insert</a></li>
+            </ul>
+        </nav>
+
+        <!-- Page Content -->
+        <div class="content">
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+    </form>
+</body>
+</html>
